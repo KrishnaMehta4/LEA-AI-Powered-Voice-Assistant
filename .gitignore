@@ -1,0 +1,5 @@
+# Ignore database file
+jarvis.db
+
+# Ignore contact CSV file
+contacts.csv
